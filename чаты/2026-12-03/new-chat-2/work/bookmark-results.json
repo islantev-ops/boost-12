@@ -1,0 +1,803 @@
+[
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Планёрка с менеджером",
+    "Id": "1Dd1-X-erR5-Mw_GuGQOR-YMr_b-kkjvrywOLYQscicM",
+    "State": "уже верно",
+    "Title": "Планёрка настя 2026",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1Dd1-X-erR5-Mw_GuGQOR-YMr_b-kkjvrywOLYQscicM/edit?pli=1&gid=572645530#gid=572645530"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Операционнная эффективность ТП ноябрь",
+    "Id": "18v26yGaU-Za30XoVpO_b0DXIxfYoJBRfJW5pQzqjbDs",
+    "State": "уже верно",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/18v26yGaU-Za30XoVpO_b0DXIxfYoJBRfJW5pQzqjbDs/edit?gid=20261103#gid=20261103"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Нагрузка планирование",
+    "Id": "1BlmNbtjs99EE5DtprUPEsfFkAeHvqqADSB2OL-oyvCs",
+    "State": "обновлено",
+    "Title": "30.11",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1BlmNbtjs99EE5DtprUPEsfFkAeHvqqADSB2OL-oyvCs/edit?gid=20261130#gid=20261130"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Клиенты ТП с договорами - Google Таблицы",
+    "Id": "14iVgdd0FGt34ukOZ1TNFUOUgNdN_MmHqcjx-mUt-hPg",
+    "State": "обновлено",
+    "Title": "Реестр 2027",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/14iVgdd0FGt34ukOZ1TNFUOUgNdN_MmHqcjx-mUt-hPg/edit?gid=2146197866#gid=2146197866"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Сводная часов по ТП (По менеджерам и исполнителям) - Google Таблицы",
+    "Id": "1LTE6QwdNudQmE_IXX-6KaQMzc1Mb1OzQUGWx28u5Uy8",
+    "State": "обновлено",
+    "Title": "Декабрь 2026",
+    "Rule": "декабрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1LTE6QwdNudQmE_IXX-6KaQMzc1Mb1OzQUGWx28u5Uy8/edit?gid=20261201#gid=20261201"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Контроль оплат ТП Счета и акты по месяцам - Google Таблицы",
+    "Id": "1_Mc45LEXX-XGrsU74Iz4fzfNgRbigCMeovm_g3SOkkU",
+    "State": "обновлено",
+    "Title": "Ноябрь 26",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1_Mc45LEXX-XGrsU74Iz4fzfNgRbigCMeovm_g3SOkkU/edit?gid=916042625#gid=916042625"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Файл учета Март",
+    "Id": "1viz0SwKgnW800ibnSlKFlL2r85NxQE8ID2_iv3bP1MA",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1viz0SwKgnW800ibnSlKFlL2r85NxQE8ID2_iv3bP1MA/edit?pli=1&gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Файл Учёта Апрель",
+    "Id": "1Ch0BhrHA37-unSwAuShEc_nRhfmqZgqOj0gHP-EMdLQ",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1Ch0BhrHA37-unSwAuShEc_nRhfmqZgqOj0gHP-EMdLQ/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Файл учета Май",
+    "Id": "1vqM8jTcq7KiHV0XZuirALptUEUiA2w8XOgDMYf43AQw",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1vqM8jTcq7KiHV0XZuirALptUEUiA2w8XOgDMYf43AQw/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Файл учёта Июнь",
+    "Id": "1g7MeUjjNEjgrabTa96uBhPN2ftIHisLjV7u3AZxjRz0",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1g7MeUjjNEjgrabTa96uBhPN2ftIHisLjV7u3AZxjRz0/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев ИюЛЬ файл учета - Google",
+    "Id": "1mpyBgeKEJQ-u-xVUK2-VtW07WcEGBMgeQc_EusGQlaQ",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1mpyBgeKEJQ-u-xVUK2-VtW07WcEGBMgeQc_EusGQlaQ/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Август файл учета",
+    "Id": "1PRSei1mraMVOHOI1RksoN-aafuuhyLY2rj37tt-eqbI",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1PRSei1mraMVOHOI1RksoN-aafuuhyLY2rj37tt-eqbI/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев сентябрь файл учета ",
+    "Id": "1rI9Nus1DQEsWlEvCwrzyyNpUUrhhf-HX-3Hj6AlqEMo",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1rI9Nus1DQEsWlEvCwrzyyNpUUrhhf-HX-3Hj6AlqEMo/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Октябрь файл учёта - Google Таблицы",
+    "Id": "1AWA1WNO1hoMPEQIUnkt51EDPxHgk7zFQHtxaAPzNRLw",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1AWA1WNO1hoMPEQIUnkt51EDPxHgk7zFQHtxaAPzNRLw/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев ноябрь файл учёта - Google Таблицы",
+    "Id": "1pDWwP838fA3Ct8lzH8mASbfn3v19VWKLWtiqRII6arU",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1pDWwP838fA3Ct8lzH8mASbfn3v19VWKLWtiqRII6arU/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев декабрь файл учёта",
+    "Id": "10RdfRivm2n4T9hxFT86Eqd5D_nIMh4BDYQ1HJNG3-GQ",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/10RdfRivm2n4T9hxFT86Eqd5D_nIMh4BDYQ1HJNG3-GQ/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Январь файл учёта - Google Таблицы",
+    "Id": "1tS3ZM0uiUTDAauZPFGW4pE0Ufcw--erMiYnZd1n5ea8",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1tS3ZM0uiUTDAauZPFGW4pE0Ufcw--erMiYnZd1n5ea8/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Февраль файл учёта - Google Таблицы",
+    "Id": "1P_e6x5M2UAk3ri5IVFHjn6wVovMysAgxoG7wBoDfaaU",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1P_e6x5M2UAk3ri5IVFHjn6wVovMysAgxoG7wBoDfaaU/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Март файл учёта ",
+    "Id": "1eIIKAEcaUH8kNbth-Ahd3fGtPf1ttrQxY-jpyJBEQo4",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1eIIKAEcaUH8kNbth-Ahd3fGtPf1ttrQxY-jpyJBEQo4/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Апрель файл учёта - Google Таблицы",
+    "Id": "1mEUfmsbf8qrEvaFySPHC-ftTV24hCrzVebACBVK6tK0",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1mEUfmsbf8qrEvaFySPHC-ftTV24hCrzVebACBVK6tK0/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Май файл учёта ",
+    "Id": "1BXd3pxP6QPsh8nncOzjgI194L6u3hxmxdrzf4VbcwkE",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1BXd3pxP6QPsh8nncOzjgI194L6u3hxmxdrzf4VbcwkE/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Июнь файл учёта",
+    "Id": "1VmC5uEy_Kjec07b53GHwyJRv9G6OIxyUAtZDrYM9H_A",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1VmC5uEy_Kjec07b53GHwyJRv9G6OIxyUAtZDrYM9H_A/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев июЛЬ файл учёта - Google Таблицы",
+    "Id": "1qi09uMaCCKQ4ABZfwxfK2-d_57wSiQlItMoJY_bMcNM",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1qi09uMaCCKQ4ABZfwxfK2-d_57wSiQlItMoJY_bMcNM/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев август файл учёта - Google Таблицы",
+    "Id": "1OPpUVRTKMLubYocrJHtcYkMbhYGB-9yHI6ZtuCFYnN8",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1OPpUVRTKMLubYocrJHtcYkMbhYGB-9yHI6ZtuCFYnN8/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Сентябрь файл учёта - Google Таблицы",
+    "Id": "1yuqiPhVMUj4lkMD3BkMnK1_j4u0p6yhIDH1-Aw3I1G8",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1yuqiPhVMUj4lkMD3BkMnK1_j4u0p6yhIDH1-Aw3I1G8/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Октябрь файл учёта - Google Таблицы",
+    "Id": "15nggfFDO7lB6ExiYmVO8-58M2Ht5wdcWSKAh7QTSl9U",
+    "State": "обновлено",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/u/1/d/15nggfFDO7lB6ExiYmVO8-58M2Ht5wdcWSKAh7QTSl9U/edit?fromCopy=true&ct=2&gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Ноябрь файл учёта",
+    "Id": "12YE32RO-FbchAmhb-w6Dbfk-GsYWYThrNFtXSBdtF4E",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/12YE32RO-FbchAmhb-w6Dbfk-GsYWYThrNFtXSBdtF4E/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Декабрь файл учёта - Google Таблицы",
+    "Id": "10HxdImY9wHuSswJKoSgUgWxoBE0E6_V8_UHg_V4Mmzs",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/10HxdImY9wHuSswJKoSgUgWxoBE0E6_V8_UHg_V4Mmzs/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Январь файл учёта - Google Таблицы",
+    "Id": "1159No8s5UfO5p49jz6TBJKLCVIA-XOs9ZyD3-S_PZUg",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1159No8s5UfO5p49jz6TBJKLCVIA-XOs9ZyD3-S_PZUg/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Февраль файл учёта - Google Таблицы",
+    "Id": "1-yBV6vYgeipx4pjF2rUXTZunRMZyqNiYY2i6qck2Gr8",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1-yBV6vYgeipx4pjF2rUXTZunRMZyqNiYY2i6qck2Gr8/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Март файл учёта",
+    "Id": "14N_KhF7YhNrBtF0T09xR8oQrjIrGFQ7U_dCfIndfaYE",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/14N_KhF7YhNrBtF0T09xR8oQrjIrGFQ7U_dCfIndfaYE/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Апрель файл учёта - Google Таблицы",
+    "Id": "1YUy1e5V-fuOHLOLWX9VbKpadA9ZR4-DWvG2QKNhlEvg",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1YUy1e5V-fuOHLOLWX9VbKpadA9ZR4-DWvG2QKNhlEvg/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев май файл учёта - Google Таблицы",
+    "Id": "1D1V47tqBQhK15P_15Ak9mgAxwbjCl7oGHvkMgrxEa_Y",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1D1V47tqBQhK15P_15Ak9mgAxwbjCl7oGHvkMgrxEa_Y/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Июнь файл учёта",
+    "Id": "1QTAV7O7f7S-A3p1-VT8CzgeP8DrrW6XSz7R90xPpL5s",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1QTAV7O7f7S-A3p1-VT8CzgeP8DrrW6XSz7R90xPpL5s/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Июль файл учёта - Google Таблицы",
+    "Id": "1IaXZJPl42xPPnBeIsXQ9jQvelr7EAY06RgeaZUxfoeU",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1IaXZJPl42xPPnBeIsXQ9jQvelr7EAY06RgeaZUxfoeU/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Август файл учёта - Google Таблицы",
+    "Id": "1LKIyIPpyL6716I4zOHWPGD6lu1CRlFnn5y-KvDx-L9o",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1LKIyIPpyL6716I4zOHWPGD6lu1CRlFnn5y-KvDx-L9o/edit?gid=1830834282#gid=1830834282"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Сентябрь файл учёта - Google Таблицы",
+    "Id": "1uwka9owG_kAqY0CVoMjrVWp_91sCgrspbjCJSr3RwWw",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1uwka9owG_kAqY0CVoMjrVWp_91sCgrspbjCJSr3RwWw/edit?gid=1830834282#gid=1830834282"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ислантьев Октябрь файл учёта - Google Таблицы",
+    "Id": "1klzpjIM2hQoYVtG6RNIqrZ5CpEa7uscWOXGcbcm7Oa8",
+    "State": "уже верно",
+    "Title": "Расчёт ЗП",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1klzpjIM2hQoYVtG6RNIqrZ5CpEa7uscWOXGcbcm7Oa8/edit?gid=861615933#gid=861615933"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Винокурова ноябрь файл учёта - Google Таблицы",
+    "Id": "1GHZfTywXKfy8J7jHwjv4JfNh45n1zzSZ0V2A4UadLyE",
+    "State": "обновлено",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1GHZfTywXKfy8J7jHwjv4JfNh45n1zzSZ0V2A4UadLyE/edit?gid=431820812#gid=431820812"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Булычева Ноябрь файл учёта - Google Таблицы",
+    "Id": "1JRnpbI27qHHPXHPGaHblVsKqoZf6ZwG6l73ZFnXK9yg",
+    "State": "обновлено",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1JRnpbI27qHHPXHPGaHblVsKqoZf6ZwG6l73ZFnXK9yg/edit?gid=431820814#gid=431820814"
+  },
+  {
+    "Folder": "ТП Руководство",
+    "Name": "Ахметчанова ноябрь файл учёта - Google Таблицы",
+    "Id": "1e1iCH5SVu0aEk9oGlMIVbBlZ5sgxzIgjVa3oXd26Hz4",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1e1iCH5SVu0aEk9oGlMIVbBlZ5sgxzIgjVa3oXd26Hz4/edit?gid=629245946#gid=629245946"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "Операционная эффективность SEO  ноябрь",
+    "Id": "1L0i3_CG7d9m3NOiVJgTmxrWGrL5-B_z7hUX1rfAEOt4",
+    "State": "обновлено",
+    "Title": "Декабрь 2026",
+    "Rule": "декабрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1L0i3_CG7d9m3NOiVJgTmxrWGrL5-B_z7hUX1rfAEOt4/edit?gid=20261201#gid=20261201"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "Коротков Учёт часов и задач",
+    "Id": "1U8q6ugMrRhzh1RFzn3Y2FsrQFXKMEbHBhBP9JwfGh6Q",
+    "State": "обновлено",
+    "Title": "Декабрь 2026",
+    "Rule": "декабрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1U8q6ugMrRhzh1RFzn3Y2FsrQFXKMEbHBhBP9JwfGh6Q/edit?gid=20261203#gid=20261203"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "Контроль оплат SEO по счета и акты",
+    "Id": "1lFH0VwRQn9bOVBI1X1xpTYFTlRgqsXBm4k5SjYUz1aU",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1lFH0VwRQn9bOVBI1X1xpTYFTlRgqsXBm4k5SjYUz1aU/edit?gid=377874795#gid=377874795"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "Сводная бюджетов по SEO проектам",
+    "Id": "1OPsJaErdLBd_L5jHezMXM5qfVw89WXAUKJBugczn6wM",
+    "State": "обновлено",
+    "Title": "Цмик",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1OPsJaErdLBd_L5jHezMXM5qfVw89WXAUKJBugczn6wM/edit?gid=929796685#gid=929796685"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "Инструкция руководителя SEO",
+    "Id": "1IRvWSZqAAzsY8mnKSJDqT-UI01Kro5pBj2Y_wjgWEbw",
+    "State": "обновлено",
+    "Title": "ТП",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1IRvWSZqAAzsY8mnKSJDqT-UI01Kro5pBj2Y_wjgWEbw/edit?gid=0#gid=0"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "Планирование работ по проектам - Google Таблицы",
+    "Id": "11m0sswuSGS5z3t0_pSJRpKf9upUUVcU2Yd1K3gWWrno",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026 · по дням",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/11m0sswuSGS5z3t0_pSJRpKf9upUUVcU2Yd1K3gWWrno/edit?pli=1&gid=20261130#gid=20261130"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "ЦМИК таблица задач - Google Таблицы",
+    "Id": "1q5FPr5ji_6lqm0Bf7sX_0GjNoLDGa2oW_lWEy7GVr1I",
+    "State": "обновлено",
+    "Title": "Декабрь 2023 (копия)",
+    "Rule": "декабрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1q5FPr5ji_6lqm0Bf7sX_0GjNoLDGa2oW_lWEy7GVr1I/edit?gid=1778496357#gid=1778496357"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "Таблица задач Подмосковье - Google Таблицы",
+    "Id": "1_2G2YmNxnefvon4iI4KJ8Rt0xlLebG-mYyET3ECsTcs",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1_2G2YmNxnefvon4iI4KJ8Rt0xlLebG-mYyET3ECsTcs/edit?gid=822903815#gid=822903815"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "Хронос_учет времени ТП - Google Таблицы",
+    "Id": "1eB1_q2-EfsgAgDj5qAasAiWjuFLTKBWktHvR2kNg3mM",
+    "State": "обновлено",
+    "Title": "Декабрь 2026",
+    "Rule": "декабрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1eB1_q2-EfsgAgDj5qAasAiWjuFLTKBWktHvR2kNg3mM/edit?gid=12022026#gid=12022026"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "Навиком таблица задач - Google Таблицы",
+    "Id": "1g_5w7Z_9QTQdnOvWq0Erv0yqzYKgp5n9v1ulqc1MIpc",
+    "State": "уже верно",
+    "Title": "Август 2026",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1g_5w7Z_9QTQdnOvWq0Erv0yqzYKgp5n9v1ulqc1MIpc/edit?gid=1567219166#gid=1567219166"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "Экогород - таблица задач - Google Таблицы",
+    "Id": "1z7Zy1CBz1--xUc8q3xY63TUAzrSQd7cvpfiK8vFWVN4",
+    "State": "обновлено",
+    "Title": "Декабрь 2026",
+    "Rule": "декабрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1z7Zy1CBz1--xUc8q3xY63TUAzrSQd7cvpfiK8vFWVN4/edit?gid=61693857#gid=61693857"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "НПО Нефть таблица задач - Google Таблицы",
+    "Id": "1JTLpDIQal11rp7RqpweaQ-4H_FOgOQoK8zuCtCOm3wU",
+    "State": "обновлено",
+    "Title": "Октябрь 2026",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1JTLpDIQal11rp7RqpweaQ-4H_FOgOQoK8zuCtCOm3wU/edit?gid=1493268849#gid=1493268849"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "Таблица задач ЭкоТеплоСтрой - Google Таблицы",
+    "Id": "1rSFh4SH6actXyDX0d_4go1niEkF-jxfKpOD6fOfC0so",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1rSFh4SH6actXyDX0d_4go1niEkF-jxfKpOD6fOfC0so/edit?gid=11022026#gid=11022026"
+  },
+  {
+    "Folder": "SEO Проекты + Руководство",
+    "Name": "Процесс в сео - Google Таблицы",
+    "Id": "1G1JeoZkpb1q8prejytuIdi-OjZGcCn7Xzyr5Qz_QQLs",
+    "State": "уже верно",
+    "Title": "Месячный цикл SEO",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1G1JeoZkpb1q8prejytuIdi-OjZGcCn7Xzyr5Qz_QQLs/edit?gid=473865485#gid=473865485"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Blaster Tool таблица задач.xlsx - Google Таблицы",
+    "Id": "1HQvb4V1X_9yl3jaf3cRpNFSU7dIxeebK",
+    "State": "обновлено",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1HQvb4V1X_9yl3jaf3cRpNFSU7dIxeebK/edit?gid=8729370#gid=8729370"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Общий файл задач Робел - Google Таблицы",
+    "Id": "1NzLSaFfKMLOQKECV0ljNYkiw_4PD1AwaZxe5tLMWbK0",
+    "State": "уже верно",
+    "Title": "Январь 25",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1NzLSaFfKMLOQKECV0ljNYkiw_4PD1AwaZxe5tLMWbK0/edit?gid=649546759#gid=649546759"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Планетарий таблица задач - Google Таблицы",
+    "Id": "17-EODOZ6ryh_ickr4138xX_vVumULOhgZDDvfHpLtZ8",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/17-EODOZ6ryh_ickr4138xX_vVumULOhgZDDvfHpLtZ8/edit?gid=11022026#gid=11022026"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Ламиера - таблица задач - Google Таблицы",
+    "Id": "1Z2Ce3lqxOaU86BvZXpa5Wx-6s0u2lDckbcWWD2i8_nc",
+    "State": "обновлено",
+    "Title": "Сентябрь 2026",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1Z2Ce3lqxOaU86BvZXpa5Wx-6s0u2lDckbcWWD2i8_nc/edit?gid=1076930327#gid=1076930327"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Теплострой таблица задач - Google Таблицы",
+    "Id": "1tY57333_n933jC8tdZJITOvWmr6deM6HGqdNrQ3YbMo",
+    "State": "обновлено",
+    "Title": "Декабрь 2025",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1tY57333_n933jC8tdZJITOvWmr6deM6HGqdNrQ3YbMo/edit?pli=1&gid=1802968191#gid=1802968191"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Таблица задач Redstar - Google Таблицы",
+    "Id": "1yrsATlkfW1go7Vb4CsNpEaHNjHrMxq2AlCkd7YTzPgc",
+    "State": "обновлено",
+    "Title": "Октябрь 2026",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1yrsATlkfW1go7Vb4CsNpEaHNjHrMxq2AlCkd7YTzPgc/edit?gid=11022026#gid=11022026"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Общий файл задач Redstar - Google Таблицы",
+    "Id": "1yrsATlkfW1go7Vb4CsNpEaHNjHrMxq2AlCkd7YTzPgc",
+    "State": "обновлено",
+    "Title": "Октябрь 2026",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1yrsATlkfW1go7Vb4CsNpEaHNjHrMxq2AlCkd7YTzPgc/edit?gid=11022026#gid=11022026"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Кремль таблица задач.xlsx - Google Таблицы",
+    "Id": "1Iaszx-l5WzbU1-4ElQoBg7OwSJLUxu6S",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1Iaszx-l5WzbU1-4ElQoBg7OwSJLUxu6S/edit?gid=960667296#gid=960667296"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Про-Энерго таблица задач - Google Таблицы",
+    "Id": "1O3KBO4s0RPSjgoKZ66OAo85XTR0Yg_P-LWOm5oE5vVA",
+    "State": "обновлено",
+    "Title": "Декабрь 2026",
+    "Rule": "декабрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1O3KBO4s0RPSjgoKZ66OAo85XTR0Yg_P-LWOm5oE5vVA/edit?gid=1116606301#gid=1116606301"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Волковский_НОВАЯ_таблица задач_2026 - Google Таблицы",
+    "Id": "1EBD6sQEIGsdzb9sZ1_P2ZQ8nnDOXm33Lgx5y5vOmqlI",
+    "State": "обновлено",
+    "Title": "Декабрь 2026",
+    "Rule": "декабрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1EBD6sQEIGsdzb9sZ1_P2ZQ8nnDOXm33Lgx5y5vOmqlI/edit?gid=1734945820#gid=1734945820"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Задачи Музей истории города - Google Таблицы",
+    "Id": "11AYHM7MitJs2ljsBoI1DzEi9SsGUbR2QogOzLFXyqik",
+    "State": "обновлено",
+    "Title": "Январь 2024",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/11AYHM7MitJs2ljsBoI1DzEi9SsGUbR2QogOzLFXyqik/edit?gid=617056541#gid=617056541"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Нордберг таблица задач - Google Таблицы",
+    "Id": "1G1PvzC5Ww1hLmiFPIB5yqagWfGZCxsQXNU1Xu_b1VMg",
+    "State": "уже верно",
+    "Title": "Март 2025",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1G1PvzC5Ww1hLmiFPIB5yqagWfGZCxsQXNU1Xu_b1VMg/edit?gid=1462068403#gid=1462068403"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Задачи Станки Трейд - Google Таблицы",
+    "Id": "1elKA3z2kmcdgdEF3yXNxxjyEgqE2OcQvw4N7_X8DI0I",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1elKA3z2kmcdgdEF3yXNxxjyEgqE2OcQvw4N7_X8DI0I/edit?gid=11032026#gid=11032026"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Арвато — таблица задач - Google Таблицы",
+    "Id": "1oh_DZ_x4qqUHRDLwabGhajU3lIS_S6y-Leb34SoEc34",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1oh_DZ_x4qqUHRDLwabGhajU3lIS_S6y-Leb34SoEc34/edit?gid=11032026#gid=11032026"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "РД таблица задач.xlsx - Google Таблицы",
+    "Id": "1gR9Nw7rkX0hvCvhjKJJ-LGDdUSi3EAvK",
+    "State": "уже верно",
+    "Title": "Июнь 2026",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1gR9Nw7rkX0hvCvhjKJJ-LGDdUSi3EAvK/edit?gid=1007895491#gid=1007895491"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Сводная таблица по Рустехнике ДОСТУПЫ",
+    "Id": "1l2CEbz5-dwvZjM5k8M1ddY1WfIbFPImfa0xaibabTuw",
+    "State": "уже верно",
+    "Title": "Рустехника",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1l2CEbz5-dwvZjM5k8M1ddY1WfIbFPImfa0xaibabTuw/edit?gid=0#gid=0"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Рустехника таблица задач - Google Таблицы",
+    "Id": "1a_I0IIP2ljsJbb5m2MFnTJbpA33yGRc54AHsGAI4bqE",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1a_I0IIP2ljsJbb5m2MFnTJbpA33yGRc54AHsGAI4bqE/edit?gid=11032026#gid=11032026"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Пряжа — таблица задач - Google Таблицы",
+    "Id": "1xiYQWMTQKIOakkydtDuolEPcyA2JtiS5ymDOWc3OJng",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1xiYQWMTQKIOakkydtDuolEPcyA2JtiS5ymDOWc3OJng/edit?gid=1128015071#gid=1128015071"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Таблица задач Подмосковье",
+    "Id": "1_2G2YmNxnefvon4iI4KJ8Rt0xlLebG-mYyET3ECsTcs",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1_2G2YmNxnefvon4iI4KJ8Rt0xlLebG-mYyET3ECsTcs/edit?gid=822903815#gid=822903815"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Полярик - таблица задач - Google Таблицы",
+    "Id": "18g_fsZIuorHPYNkpfOmmYTjxojj7Cpkq2K4eeIqoMIE",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/18g_fsZIuorHPYNkpfOmmYTjxojj7Cpkq2K4eeIqoMIE/edit?gid=11052026#gid=11052026"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Задачи ЯХМ - Google Таблицы",
+    "Id": "1prd4_MPpdIUSdBxB-XMHZnfS6ybALSahBgsSU01WBxk",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1prd4_MPpdIUSdBxB-XMHZnfS6ybALSahBgsSU01WBxk/edit?gid=207706361#gid=207706361"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Заповедная поляна - таблица задач - Google Таблицы",
+    "Id": "1cY4GuLZERjw4s03v4yV75ZG_ZjZeiUHz6gIr8z5pizQ",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1cY4GuLZERjw4s03v4yV75ZG_ZjZeiUHz6gIr8z5pizQ/edit?gid=120261101#gid=120261101"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "ЦМИК таблица задач - Google Таблицы",
+    "Id": "1q5FPr5ji_6lqm0Bf7sX_0GjNoLDGa2oW_lWEy7GVr1I",
+    "State": "обновлено",
+    "Title": "Декабрь 2023 (копия)",
+    "Rule": "декабрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1q5FPr5ji_6lqm0Bf7sX_0GjNoLDGa2oW_lWEy7GVr1I/edit?gid=1778496357#gid=1778496357"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "ОЛЕГА GDP таблица задач.xlsx - Google Таблицы",
+    "Id": "1aHFa64vNT9Vh6f9SLqMPLYqlKdxVpwAY",
+    "State": "уже верно",
+    "Title": "Общая сводка",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1aHFa64vNT9Vh6f9SLqMPLYqlKdxVpwAY/edit?gid=1793450297#gid=1793450297"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Полина ГДП - Google Таблицы",
+    "Id": "1WD4d4GAYG1Fq42yB8bkjHDWNiNcoxN5gef5h6qHBQeo",
+    "State": "уже верно",
+    "Title": "Октябрь",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1WD4d4GAYG1Fq42yB8bkjHDWNiNcoxN5gef5h6qHBQeo/edit?gid=513023130#gid=513023130"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "GDP таблица задач - Google Таблицы",
+    "Id": "1FOskeqbUMhcudEUHVQmYql7Ojb15XdmmVPOTbOPMIkc",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1FOskeqbUMhcudEUHVQmYql7Ojb15XdmmVPOTbOPMIkc/edit?gid=11022026#gid=11022026"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "НОВАТ Таблица задач - Google Таблицы",
+    "Id": "1Ydf_FpDxXYqgCzzcZcWdiAZghV_vJe9A2Rvx7Zq0uR0",
+    "State": "обновлено",
+    "Title": "Декабрь 2026",
+    "Rule": "декабрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1Ydf_FpDxXYqgCzzcZcWdiAZghV_vJe9A2Rvx7Zq0uR0/edit?gid=177382229#gid=177382229"
+  },
+  {
+    "Folder": "ТП Проекты",
+    "Name": "Бизнес школа таблица задач - Google Таблицы",
+    "Id": "1zubdHfPfAvp9RQwJuqvxS_A8iG_yu3ceBi2eTFEhIZo",
+    "State": "обновлено",
+    "Title": "Октябрь 2026",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1zubdHfPfAvp9RQwJuqvxS_A8iG_yu3ceBi2eTFEhIZo/edit?gid=1297046438#gid=1297046438"
+  },
+  {
+    "Folder": "Красная Звезда ☭",
+    "Name": "Реестр документов 2024-2026 - Google Таблицы",
+    "Id": "1i7sWe9S00PwA-J4a23-PCLNmOqyTeMTA2Ia3ueiKLyM",
+    "State": "обновлено",
+    "Title": "Декабрь 2026",
+    "Rule": "декабрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1i7sWe9S00PwA-J4a23-PCLNmOqyTeMTA2Ia3ueiKLyM/edit?pli=1&gid=113202601#gid=113202601"
+  },
+  {
+    "Folder": "Красная Звезда ☭",
+    "Name": "Лицензии Битрикса",
+    "Id": "1cHyYk_Dzm9n0ZF-DtuRNVLGYtaWjL9N_IDDmAE96SB0",
+    "State": "уже верно",
+    "Title": "Лист1",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1cHyYk_Dzm9n0ZF-DtuRNVLGYtaWjL9N_IDDmAE96SB0/edit?gid=0#gid=0"
+  },
+  {
+    "Folder": "Красная Звезда ☭",
+    "Name": "Номера договоров - Google Таблицы",
+    "Id": "19fish1Nvw6jGvczkKn_0Xk2NCfzKstDZtGxp1U_DaNo",
+    "State": "обновлено",
+    "Title": "2026",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/19fish1Nvw6jGvczkKn_0Xk2NCfzKstDZtGxp1U_DaNo/edit?gid=905229278#gid=905229278"
+  },
+  {
+    "Folder": "Красная Звезда ☭",
+    "Name": "Интернет-магазины Аспро — таблица сравнения - Google Таблицы",
+    "Id": "1sP-1Xw89C-bwQTKha1oO5pcIS7ger31LjGxDDGBirF0",
+    "State": "уже верно",
+    "Title": "Интернет-магазины Аспро ",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/1sP-1Xw89C-bwQTKha1oO5pcIS7ger31LjGxDDGBirF0/edit?b24form_user=1.319423-1723536749-709acdf83e343c9c77a847f178c07ae29799a23ae6d6ddddbc9fbe246bfe1cba&gid=1911467269#gid=1911467269"
+  },
+  {
+    "Folder": "Красная Звезда ☭",
+    "Name": "декабрь_2024_учет_часов(1)",
+    "Id": "12UuQ5CaTiseTeLFcy6aw4qDt__ipgI3bYfYV6N29owg",
+    "State": "уже верно",
+    "Title": "Sheet1",
+    "Rule": "первая",
+    "Url": "https://docs.google.com/spreadsheets/d/12UuQ5CaTiseTeLFcy6aw4qDt__ipgI3bYfYV6N29owg/edit?gid=2067462492#gid=2067462492"
+  },
+  {
+    "Folder": "Красная Звезда ☭",
+    "Name": "Расчеты с субподрядчиками",
+    "Id": "1-NQnt6eJ_KMgQMrVMzU4aNmtn2FC8LAMIsp-q_CRnMU",
+    "State": "обновлено",
+    "Title": "Ноябрь 2026",
+    "Rule": "ноябрь",
+    "Url": "https://docs.google.com/spreadsheets/d/1-NQnt6eJ_KMgQMrVMzU4aNmtn2FC8LAMIsp-q_CRnMU/edit?gid=757812662#gid=757812662"
+  }
+]

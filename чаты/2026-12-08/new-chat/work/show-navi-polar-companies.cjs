@@ -1,0 +1,2 @@
+const g=require('D:/GPT Codex Redstar/Codex-config/redstar/lib/gsheets');
+g.readMany('1lFH0VwRQn9bOVBI1X1xpTYFTlRgqsXBm4k5SjYUz1aU',["'Ноябрь 2026'!A1:M20","'Декабрь 2026'!A1:M20"],{unformatted:true}).then(result=>result.forEach((rows,i)=> rows.forEach((r,j)=>{if(/полярик|навиком/i.test(r[0]))console.log(i,j+1,JSON.stringify(r.slice(0,8)));}))).catch(e=>{console.error(e.message);process.exitCode=1;});

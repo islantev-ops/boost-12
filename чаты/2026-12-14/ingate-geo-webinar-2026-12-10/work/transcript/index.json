@@ -1,0 +1,72 @@
+{
+  "source": "C:\\Users\\Сергей Гусев\\AppData\\Local\\Redstar-Webinars\\Ingate-GEO-20261210\\audio.m4a",
+  "sourceHash": "7faba94983c380f91cac9a02aa5c2880d57f50eecd76853d59ab0842d8f90451",
+  "mode": "media",
+  "duration": 6033.048,
+  "processedUntil": 6033.048,
+  "firstCue": 0,
+  "lastCue": 6029.52,
+  "warnings": [],
+  "chunks": [
+    {
+      "file": "text-001.txt",
+      "chars": 9953,
+      "start": 0,
+      "end": 579.72
+    },
+    {
+      "file": "text-002.txt",
+      "chars": 9970,
+      "start": 579.72,
+      "end": 1122.4
+    },
+    {
+      "file": "text-003.txt",
+      "chars": 9592,
+      "start": 1122.4,
+      "end": 1676.58
+    },
+    {
+      "file": "text-004.txt",
+      "chars": 9957,
+      "start": 1676.58,
+      "end": 2200.94
+    },
+    {
+      "file": "text-005.txt",
+      "chars": 9889,
+      "start": 2200.94,
+      "end": 2865.56
+    },
+    {
+      "file": "text-006.txt",
+      "chars": 9909,
+      "start": 2865.56,
+      "end": 3569.52
+    },
+    {
+      "file": "text-007.txt",
+      "chars": 9956,
+      "start": 3569.52,
+      "end": 4234.44
+    },
+    {
+      "file": "text-008.txt",
+      "chars": 9912,
+      "start": 4234.44,
+      "end": 4897.12
+    },
+    {
+      "file": "text-009.txt",
+      "chars": 9965,
+      "start": 4897.12,
+      "end": 5554.96
+    },
+    {
+      "file": "text-010.txt",
+      "chars": 7796,
+      "start": 5554.96,
+      "end": 6029.52
+    }
+  ]
+}

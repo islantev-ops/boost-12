@@ -1,0 +1,5523 @@
+{
+  "presentationId": "1U_veNBGbJaiUYzKfmgDZD7sv95nrWRDm6chK5yBRwgc",
+  "pageSize": {
+    "width": {
+      "magnitude": 12192000,
+      "unit": "EMU"
+    },
+    "height": {
+      "magnitude": 6858000,
+      "unit": "EMU"
+    }
+  },
+  "slides": [
+    {
+      "objectId": "p1",
+      "pageElements": [
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "GEO для B2B и B2G",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Сложный продукт",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Как покупатели выбирают поставщика с ИИ и как измерить видимость бренда",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Ingate Group × Semantera  /  10 декабря 2026",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p1:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p1:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Откройте обучение вопросом, какие возражения о поставщике коллеги хотели бы выявить до первого звонка. Материал разбирает вебинар Ingate Group и Semantera от 10.12.2026 целиком, от вступления до заключительных вопросов. Николай Шестаков рассказывает о поведении и методике замеров. Алёна Шумова показывает кейсы Ingate и работу с длинной сделкой. Григорий Загребельный ведёт обсуждение. Упражнение и распределение работ SEO, GEO и ТП в конце добавлены Redstar."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p1:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p1:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p2",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Где GEO влияет на выбор",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Список поставщиков",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Ассистент собирает варианты и поясняет, почему их стоит рассмотреть.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Проверка кандидата",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Закупщик перепроверяет роль компании, условия поставки, документы и репутацию.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Возврат к бренду",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Человек может найти компанию по имени позже или позвонить из ответа.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Проверяем, назвали ли компанию и какие аргументы покупатель получил.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  00:03:12–00:14:08",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "2 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p2:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p2:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Покажите на примере поставщика промышленной тары. Покупатель просит сравнить производителей, проверяет двух из списка и возвращается к компании, которую запомнил. Спросите, какая часть этой последовательности попадёт в веб-аналитику. Шестаков привёл 69% покупателей корпоративных продуктов, изменивших исходное предпочтение, по данным G2, и +83% выручки на визит из ИИ по отдельному замеру ритейла США Adobe. Эти величины описывают разные выборки. Из них нельзя вычислить вклад GEO в сделки клиента. Semantera, с. 5–8."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 00:03:12–00:14:08: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p2:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p2:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p3",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Один ответ может ввести в заблуждение",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Что собирать",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Упоминание, место, долю голоса, ссылку, тон и точность фактов.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Как повторять",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Один набор вопросов. Чистые сессии. Несколько прогонов в каждой системе.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Как исправлять",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Привязать ошибку или пропуск к странице, источнику и ответственному.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Отдельно проверяйте повторяемость ответа и правильность фактов.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  00:15:35–00:21:49",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "3 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p3:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p3:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "В замере Semantera только 1% из 496 пар повторов дал тот же набор сайтов. 8% — среднее пересечение источников между системами, знаменатель другой. Методика на слайде Semantera включает 3–5 прогонов и оценку разброса. На старте Шестаков предлагает повторять съём каждые одну-две недели, при стабилизации — ежемесячно. Банк из кейса получал 79% упоминаний и 11% первых мест. Попросите коллег объяснить, какую работу заказали бы по каждой из этих метрик. Semantera, с. 10–14."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 00:15:35–00:21:49: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p3:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p3:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p4",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Разбор Ingate",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Веб-поиск, источники и вопросы участников сложной закупки",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  00:38:32–01:29:54",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "4 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p4:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p4:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Перейдите от рыночных наблюдений к примерам диагностики. Шумова опирается на 36 обезличенных брендов B2B/B2G, примерно 27 000 ответов и девять систем или режимов. Некоторые примеры B2C нужны для сравнения. Вопрос об отслеживании бренда в опросах Semantera и Ingate сравнивать напрямую нельзя, поскольку выборки и формулировки отличаются. Ingate, с. 5–7."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 00:38:32–01:29:54: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p4:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p4:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p5",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Веб-поиск меняет ответ",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "8%",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Без поиска",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "50%+",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "С веб-поиском",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Кейс Ingate по оформлению документов для бизнеса.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  00:46:19–00:49:31",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "5 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p5:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p5:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Обе цифры — доля упоминаний одного бренда в кейсе B2B/B2G. На слайде Ingate для сравнения указан тот же день и два сервиса замера, поэтому проценты не изолируют эффект переключателя. Сравнение на одних и тех же 50 вопросах в Алисе AI показано отдельно для гимнастических центров, 4% против 92%. Уточните у коллег, какие ассистент и контур действительно использует покупатель. Публичный замер с веб-поиском и закрытая система без выхода в веб отвечают в разных условиях. Ingate, с. 8–10."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 00:46:19–00:49:31: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p5:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p5:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p6",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Источники зависят от ниши",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Упаковка",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "20 из 25 частых источников в кейсе Ingate — сайты производителей.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Кредитное бюро",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Важны данные регулятора и совпадение фактов на сайте бюро.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Ветеринарная фарма",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "В ответах заметны профильные справочники и аптеки.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Стройте карту источников по ответам на вопросы ваших закупщиков.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  00:50:08–00:57:16",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "6 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p6:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p6:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Предложите участникам назвать источники по своей нише и затем сверить с цитированиями в ответах. По кредитному бюро в замере был источник регулятора в 72% ответов, а сайт клиента — в 71%. По бытовой технике в примере Ingate сайт бренда встречался в 8% ответов. Шестаков объяснял отсутствие Дзена в своей коммерческой выборке возможной разницей тем. Это гипотеза. Также покажите, почему подзапросы в Google, Яндексе, Bing и Brave дают разный пул документов. Данные и режимы относятся к дате эфира. Ingate, с. 10–11, 17–18. Semantera, с. 9."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 00:50:08–00:57:16: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p6:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p6:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p7",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Как исправить факт о поставщике",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Найдите источник",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Сохраните ответ и URL. Проверьте, откуда взялись роль, цена или адрес.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Согласуйте факт",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Обновите страницу. Подтвердите те же сведения в независимых источниках.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Повторите замер",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Вернитесь к тем же вопросам и сравните несколько ответов после правки.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Завод, описанный как посредник, может выпасть из закупки.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  00:57:16–01:03:47",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "7 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p7:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p7:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Четыре искажения на примерах Ingate: пропавший сайт, завод в списке посредников, домен другой компании и старая цена. Формулировку об оптовой цене Ingate назвала возможной причиной ошибки классификации, подтверждения причины не было. Ветеринарная статья от 30 октября попала в источники 27 ответов через три дня. На том же наборе из 38 вопросов упоминания были 34% на 30 сентября, 40% в среднем за октябрь и 53% на 2 ноября. Спикер планировала проверить последний показатель следующими замерами. В ответах выросло цитирование всего раздела. Ingate, с. 12–14."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 00:57:16–01:03:47: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p7:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p7:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p8",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Формулировка меняет список",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "46%",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Поиск оптовой покупки",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "13%",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Выбор производителя",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Доля упоминаний одного завода в двух группах вопросов.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  01:03:47–01:10:26",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "8 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p8:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p8:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Объясните цепочку Ingate. Модель формирует подзапросы, находит перечни компаний, отдельно проверяет кандидатов и формирует итоговый список. Если бренда нет, выясните, на каком этапе он отсеялся. Позиции в одном поисковике и по одному ключу описывают только часть сценариев. Ingate показала выдачи Google, Bing и Brave по одному запросу. Можно предложить коллегам назвать подкатегории со своей семантикой. У завода 46% для банок бытовой химии и 0% для банок под соусы. Ingate, с. 15–19."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 01:03:47–01:10:26: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p8:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p8:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p9",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Кто спрашивает и зачем",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Роли",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Технолог, закупщик, собственник, госзаказчик. У каждого свои критерии.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Этапы",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Поиск решения, сравнение, проверка поставщика, защита выбора.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Вопросы",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Ищите их в семантике, разговорах с продажами, CRM и закупочных материалах.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Вордстат помогает найти темы. Охват промптов остаётся неизвестным.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  01:10:26–01:15:47",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "9 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p9:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p9:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Попробуйте на упаковке. Технолог спрашивает о совместимости с продуктом, закупщик — о партии и сроках, собственник — об окупаемости смены поставщика, госзаказчик — о наличии подтверждающих документов. Добавьте вопросы этапов проверки и защиты выбора. У мебельных туров результат по частным и проектным закупкам был 52%, по ресторанам, отелям и офисам — 18%. В ветфарме результат 0 из 326 спикер связала с вопросами потребительского характера в B2B-срезе. Ingate, с. 20–23."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 01:10:26–01:15:47: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p9:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p9:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p10",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Что показать руководителю",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Видимость",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Доля упоминаний рядом с конкурентами по системам и числу ответов.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Точность и ссылки",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Правильно ли описаны компания и продукт. Какие страницы использовали модели.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Связь с заявками",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Прямые визиты из ИИ, ответы в CRM и сопоставимая динамика спроса.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Сравнивайте несколько замеров. Показывайте разброс и объём выборки.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  01:15:47–01:17:07",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "10 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p10:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p10:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Спросите, что выбрать первым. Улучшить описания поставщика с ошибочной ролью или поднять долю любых упоминаний. Ingate наблюдала изменение наличия бренда в 30–50% пар «вопрос × система» при повторных ответах. У производителя упаковки дневной диапазон за месяц был 20–26%. Пример ежемесячного отчёта включает разбор источников, совпадение с тезисами позиционирования и перечень работ. Перед публикацией проверьте синонимы названия бренда вручную. Ingate, с. 24–25, 30."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 01:15:47–01:17:07: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p10:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p10:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p11",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Как связать GEO с заявками",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Аналитика",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Учитывайте переходы с распознанным источником из ИИ.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "CRM и звонки",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Добавьте ответ «нейросеть» и уточняйте, где клиент узнал о компании.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Динамика",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Сопоставляйте срезы видимости, брендовый спрос и заявки за те же периоды.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Порог окупаемости рассчитывают по бюджету и марже договора.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  01:17:07–01:20:02",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "11 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p11:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p11:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "На слайде Ingate указано 0,06% прямого трафика из ИИ по 451 сайту за январь–сентябрь 2026 года. Черновая расшифровка дала 6%, используйте цифру со слайда. Pew Research, по данным слайда, сравнивает другую метрику: 8% визитов в поиск Google с переходом по обычной ссылке при наличии сводки против 15% без неё. Покажите, почему прямые визиты не покрывают просмотр ответа с последующим брендовым поиском. Корреляция помогает формулировать гипотезу, причинный вклад в договоры остаётся неизвестным. Для бюджета используйте стартовый уровень, ориентир по лидеру и сценарии на 6 и 12 месяцев. Ingate, с. 26–27."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 01:17:07–01:20:02: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p11:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p11:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p12",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Кейс производителя ПЭТ-тары",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "6,4%",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "17 августа 2026",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "28,9%",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "23 ноября 2026",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Доля ответов с упоминанием клиента в замере Ingate по 9 системам.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  01:20:02–01:20:45",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "12 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p12:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p12:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Разница 22,5 процентного пункта, рост около 4,5 раза в этой выборке. 82% цитирований сайта пришлись на каталог. Ingate внедряла доступ роботов, страницы с фактами, IndexNow, микроразметку, тексты и размещения. Доля эффекта каждой меры отдельно неизвестна. По вопросам выбора производителя оставалось 13% упоминаний против 46% у оптового интента. Кредитное бюро работало над точностью при высокой видимости, а у организатора мебельных туров следующим направлением стали B2B-страницы и кейсы. Ingate, с. 28–29."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 01:20:02–01:20:45: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p12:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p12:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p13",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Когда начинать с диагностики",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Есть ли выбор",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Называют ли модели компании и сравнивают ли их по важным критериям?",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Что можно доказать",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Какие характеристики, условия и отличия клиент разрешит опубликовать?",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Что доступно в срок",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Как быстро можно согласовать страницу, подтверждения и повторный замер?",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "По ответам решите, расширять присутствие или уточнять описание бренда.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  01:21:09–01:26:04",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "13 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p13:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p13:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Ingate делит работу на диагностику, сайт, внешние источники и мониторинг. Если компании в ответах почти не называются, сначала оцените целесообразность продвижения и проверьте точность брендовых ответов. Если позиция уже высокая, часто важнее точная страница услуги, цена или информация о документах. Для коммерческих вопросов проверьте продуктовые страницы, для информационных — статьи и FAQ. При нехватке публичных сведений обсудите диапазоны и обезличенные кейсы. Тариф Ingate и предложение Semantera из эфира относятся к разным объёмам и не определяют бюджет Redstar. Ingate, с. 31–36."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 01:21:09–01:26:04: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p13:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p13:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p14",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Вопросы в конце вебинара",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Что публиковать",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Согласуйте позиционирование. Подтвердите его на сайте и у внешних источников.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Какие системы брать",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Начните с доступных покупателю систем. Проверяйте и поиск, и чаты.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Куда идти в узкой нише",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Снимите реальные вопросы. Используйте источники, которые уже влияют на ответы.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Список площадок подбирают по роли покупателя, вопросу и категории.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ВЕБИНАР  01:29:54–01:40:33",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "14 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p14:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p14:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Кратко пройдите вопросы. 01:30:10 — согласованное позиционирование перед тиражированием. 01:31:23 — Ingate использует собственные замеры и независимые сервисы. 01:32:49 — контекст вопроса влияет на рекламу рядом с ответом по пересказу Шумовой, детали системы не раскрыты. 01:33:44 — набор моделей под аудиторию. 01:35:15 — диагностика источников в очень узкой теме. 01:37:40 — ГигаЧат исключили из части замеров из-за ошибок и пропусков в их выборке. 01:38:12 — Загребельный о поисковых ответах Алисы и отдельных чатах."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар 01:29:54–01:40:33: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p14:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p14:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p15",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Применение в Redstar",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Идеи для продукта «Продвижение сайта»",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "15 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p15:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p15:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "С этого слайда идут предложения Redstar. Вебинар дал исходные методы, распределение ролей и критерии пилота здесь предложены для обсуждения. Попросите участников назвать категорию с понятным целевым действием и доступными правками на сайте."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p15:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p15:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p16",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Один пилот для SEO, GEO и ТП",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "SEO",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Разобрать интенты и подзапросы. Подготовить коммерческие страницы и ответы.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "GEO",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Снять ответы по ролям. Разобрать источники и проверить точность фактов.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "ТП",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Проверить целевые URL и техническую доступность. Внедрить согласованные правки.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Результат пилота — список правок с доказательствами и датой повторного замера.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "16 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p16:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p16:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Выберите одну категорию, где уже появляются списки поставщиков и можно представить проверяемые отличия клиента. Утвердите формат стартового и повторного замера до внедрения. В карточке факта зафиксируйте формулировку, подтверждение, целевой URL, дату актуальности и ответственного. Какие данные можно публиковать, подтверждает клиент. В отчёте покажите отдельно новые источники, повторяемость упоминания, исправление критичных ошибок и наблюдения из CRM. Это предложения Redstar."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p16:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p16:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p17",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Практика на одной категории",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Составьте вопросы",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Технолог, закупщик и собственник. Этапы сравнения и проверки.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Снимите ответы",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Несколько чистых прогонов. Сохраните режим, тексты и источники.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Назначьте правку",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Один пропуск или ошибка, подтверждение, ответственное звено и повторный замер.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Обсудите, по какому признаку вы поймёте, что правка сработала.",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "17 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p17:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p17:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Учебный пример Redstar. Поставщик ПЭТ-тары для бытовой химии. Технолог проверяет совместимость материала, закупщик — срок и минимальную партию, собственник — стабильность поставок. Попросите участников показать реальный результат своего прогона и отметить точную цитату или пропущенный факт. Согласуйте, какой вопрос повторят после изменения и что будет признаком улучшения. Для обсуждения предложите случай, когда видимость выросла, а все ответы по-прежнему называют завод посредником."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p17:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p17:notes_i3"
+          }
+        }
+      }
+    },
+    {
+      "objectId": "p18",
+      "pageElements": [
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Материалы вебинара",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Как продвигать сложный B2B- и B2G-продукт через GEO",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Николай Шестаков, Алёна Шумова и Григорий Загребельный · 10.12.2026",
+                    "style": {
+                      "fontFamily": "Golos Text"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Открыть запись",
+                    "style": {
+                      "fontFamily": "Golos Text",
+                      "link": {
+                        "url": "https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {}
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "Редстар",
+                    "style": {
+                      "fontFamily": "Onest"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "shape": {
+            "text": {
+              "textElements": [
+                {},
+                {
+                  "textRun": {
+                    "content": "18 / 18",
+                    "style": {
+                      "fontFamily": "JetBrains Mono"
+                    }
+                  }
+                },
+                {
+                  "textRun": {
+                    "content": "\n",
+                    "style": {
+                      "fontFamily": "Arial"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "slideProperties": {
+        "notesPage": {
+          "pageElements": [
+            {
+              "objectId": "p18:notes_i2",
+              "shape": {}
+            },
+            {
+              "objectId": "p18:notes_i3",
+              "shape": {
+                "text": {
+                  "textElements": [
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Запись длится 1:40:33. Слайды Шестакова: https://ingate.ru/upload/download_files/semantera_ingate_visual.pdf"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Слайды Ingate: https://ingate.ru/upload/download_files/kak_prodvigat_slozhnyj_b2b_b2g_produkt_cherez_geo__10_dekabrya_v6.pdf"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "В учебном конспекте Redstar есть кликабельные таймкоды и оговорки к спорным цифрам. Номера страниц в заметках соответствуют положению страницы в PDF. Рыночные и кейсовые показатели в материалах относятся к дате эфира."
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    },
+                    {},
+                    {
+                      "textRun": {
+                        "content": "Вебинар: https://vkvideo.ru/video-14475242_456239520?list=ln-ZbwllHjpyLumqPQS4z"
+                      }
+                    },
+                    {
+                      "textRun": {
+                        "content": "\n"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "objectId": "p18:notes_i4",
+              "shape": {}
+            }
+          ],
+          "notesProperties": {
+            "speakerNotesObjectId": "p18:notes_i3"
+          }
+        }
+      }
+    }
+  ],
+  "title": "Ingate GEO, 10.12.2026 · Обучение Redstar"
+}
